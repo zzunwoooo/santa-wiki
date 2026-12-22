@@ -178,7 +178,7 @@ footer img{width:64px;margin:0 auto 8px}
 <div class="two"><div>
 <p>요정 대장간의 모루를 우클릭하고 도구를 고릅니다. 한 번에 강화권 1장이 들고, 최대 +10까지 올릴 수 있습니다. 한 구역의 집 4채를 모두 배송하면 우편함으로 <b>강화권 5장</b>을 받습니다.</p>
 <table><thead><tr><th>지금 단계</th><th>실패했을 때</th></tr></thead><tbody><tr><td>+0 ~ +2</td><td>단계 유지</td></tr><tr><td>+3 ~ +5</td><td>유지 또는 1단계 하락</td></tr><tr><td>+6 ~ +9</td><td>유지, 1단계 하락 또는 파손</td></tr></tbody></table>
-<p>도구가 부서지면 +0 도구를 다시 받습니다.</p></div>
+<p>도구가 부서지면 사라집니다. 엘프 마트에서 새로 사야 합니다.</p></div>
 <img class="shot" src="img/s_enh.jpg" alt="도구 강화 화면" loading="lazy"></div>
 <table><thead><tr><th>도구</th><th>강화 효과</th></tr></thead><tbody>
 <tr><td><span data-i="watering_can"></span></td><td>작물이 빨리 자랍니다. +3에 3×3, +6에 5×5, +9에 7×7칸까지 한 번에 물을 줍니다.</td></tr>
@@ -223,7 +223,7 @@ footer img{width:64px;margin:0 auto 8px}
 <h2>루돌프 감옥</h2>
 <div class="two"><div>
 <p>감옥에 갇히면 10분 동안 나갈 수 없습니다. 안에 있는 루돌프를 우클릭해서 목욕을 시키면 더 빨리 나올 수 있습니다.</p>
-<ul><li>비누칠, 헹구기, 말리기를 1분 안에 끝내면 수감 시간이 30초 줄어듭니다.</li><li>목욕은 한 번 갇힐 때마다 최대 7번 할 수 있습니다.</li><li>가방에 감옥 열쇠가 있으면 갇힐 때 자동으로 1개를 쓰고 5분이 줄어듭니다.</li><li>감옥에 들어가면 눈덩이 16개를 받습니다. 함께 갇힌 사람에게 맞히면 잠시 느려지고, 목욕 중이면 1분 제한 시간이 5초 깎입니다.</li></ul></div>
+<ul><li>비누칠, 헹구기, 말리기를 1분 안에 끝내면 수감 시간이 30초 줄어듭니다.</li><li>목욕은 한 번 갇힐 때마다 최대 5번 할 수 있습니다.</li><li>가방에 감옥 열쇠가 있으면 갇힐 때 자동으로 1개를 쓰고 5분이 줄어듭니다.</li><li>감옥에 들어가면 눈덩이 16개를 받습니다. 함께 갇힌 사람에게 맞히면 잠시 느려지고, 목욕 중이면 1분 제한 시간이 5초 깎입니다.</li></ul></div>
 <img class="shot" src="img/s_bath.jpg" alt="루돌프 목욕 미니게임 화면" loading="lazy"></div>
 </div></section>
 
@@ -303,9 +303,9 @@ ornament|오너먼트|선물|장식 작업대
 pinecone_wreath|솔방울 리스|선물|장식 작업대
 shell_star|조개 별장식|선물|장식 작업대
 gift_box|선물 상자|선물|포장대에서 포장. 적힌 번호의 집으로 배송
-watering_can|루돌프 물뿌리개|도구|첫 접속 때 받음. 작물에 물 주기
-harvest_shears|눈꽃 수확 가위|도구|첫 접속 때 받음. 다 자란 작물 수확
-oven_mitt|산타의 오븐 장갑|도구|첫 접속 때 받음. 쿠키 오븐에 필요
+watering_can|루돌프 물뿌리개|도구|첫 접속 때 받음, 엘프 마트. 작물에 물 주기
+harvest_shears|눈꽃 수확 가위|도구|첫 접속 때 받음, 엘프 마트. 다 자란 작물 수확
+oven_mitt|산타의 오븐 장갑|도구|첫 접속 때 받음, 엘프 마트. 쿠키 오븐에 필요
 land_deed|땅문서|도구|첫 접속 때 받음. 내 땅 설치
 dev_oven|쿠키 오븐|장치|엘프 마트. 과자 굽기
 dev_toy|장난감 작업대|장치|엘프 마트. 장난감 조립
@@ -336,7 +336,7 @@ $('#devs').innerHTML=[
 ['deco','장식 작업대','탑 쌓기','<span class="key">스페이스</span>나 클릭으로 층을 내려놓습니다. 아래층과 어긋난 만큼 잘리고, 딱 맞으면 조금 넓어집니다.','stack',[['ornament','glass_bead*2 red_ribbon*1'],['pinecone_wreath','pine_cone*3 holly*2 red_ribbon*1'],['shell_star','seashell*2 pearl*1']]]
 ].map(d=>`<div class="dev"><img src="img/d_${d[0]}.png" alt="${d[1]}"><div><h3>${d[1]}</h3><ul class="rec">${d[5].map(r=>`<li><b>${im(r[0])}${N[r[0]]}</b>${its(r[1])}</li>`).join('')}</ul></div><figure><img class="shot" src="img/g_${d[4]}.jpg" alt="${d[2]} 화면" loading="lazy"><figcaption><b>${d[2]}</b> · ${d[3]}</figcaption></figure></div>`).join('');
 const pr=(k,v)=>`<span class="c">${im(k,k=='coin'?'코인':'마일리지')}${v}</span>`;
-rows('#mart',[['씨앗 1개',pr('coin','100')],['낚싯대',pr('coin','200')],['양동이',pr('coin','100')],[it('delivery_box'),pr('coin','140')],[it('wrapping_paper'),pr('coin','100')],[it('red_ribbon'),pr('coin','120')],['제작 장치 1개',pr('coin','3,000')]]);
+rows('#mart',[['씨앗 1개',pr('coin','100')],['낚싯대',pr('coin','200')],['양동이',pr('coin','100')],[it('delivery_box'),pr('coin','140')],[it('wrapping_paper'),pr('coin','100')],[it('red_ribbon'),pr('coin','120')],['제작 장치 1개',pr('coin','3,000')],["작업 도구 1개",pr("coin","3,000")]]);
 rows('#mile',[['normal_box','100'],['enhance_ticket','110'],['inv_save','150'],['premium_box','300'],['guard_down','330'],['guard_break','330'],['jail_key','350']].map(r=>[it(r[0]),pr('mileage',r[1])]));
 // 도감 검색
 let kind='전체';const ks=['전체',...new Set(D.map(d=>d[2]))];
