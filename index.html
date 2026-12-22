@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>크리스마스의 악몽 위키</title>
+<meta name="description" content="크리스마스의 악몽 서버 위키. 선물 제작부터 썰매 배송, 퇴근까지 모두 정리했습니다.">
+<meta property="og:title" content="크리스마스의 악몽 위키">
+<meta property="og:description" content="선물 제작부터 썰매 배송, 퇴근까지">
+<meta property="og:image" content="https://zzunwoooo.github.io/santa-wiki/img/bg.jpg">
+<link rel="icon" href="img/icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1b33);--ink:light-dark(#1f2a24,#eef2fa);--sub:light-dark(#56635b,#b3bfd6);--line:light-dark(#dfe6e1,#2b3b5e);--soft:light-dark(#eef5f0,#182747);--red:light-dark(#c0272d,#ff7b78);--green:light-dark(#17573a,#8fd6ac);--btn:#c0272d;--deep:#123f2b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans KR","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word}
+img{max-width:100%;display:block}
+h1,h2,h3,.j{font-family:Jua,"Malgun Gothic",sans-serif;font-weight:400;line-height:1.2;margin:0}
+a{color:var(--red)}
+:focus-visible{outline:3px solid #f0b93a;outline-offset:2px}
+.hero{position:relative;padding:0 max(5vw,16px);min-height:min(74vh,660px);display:flex;align-items:flex-end;background:#16284f url(img/bg.jpg) 62% 40%/cover;color:#fff}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0d1b3a00 30%,#0d1b3acc 100%)}
+.hero>div{position:relative;width:100%;max-width:1160px;margin:auto auto 0;padding:120px 0 40px}
+.hero h1{font-size:clamp(36px,6vw,56px)}
+.hero p{margin:10px 0 20px;max-width:34em;font-size:17px}
+.go{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:12px;background:var(--btn);color:#fff;text-decoration:none;font:20px Jua,"Malgun Gothic",sans-serif;margin:0 8px 8px 0}
+.go:hover{background:#a01d23}.go.b{background:#fff;color:#123f2b}.go.b:hover{background:#e6efe9}
+nav{position:sticky;top:0;z-index:5;background:var(--deep);display:flex;gap:2px;padding:6px max(5vw,16px,(100vw - 1184px)/2);scrollbar-width:none}
+nav a{flex:none;color:#fff;text-decoration:none;padding:9px 9px;border-radius:9px;font:15.5px/1.6 Jua,"Malgun Gothic",sans-serif}
+nav a:hover{background:#ffffff1f}nav a.on{background:#fff;color:#123f2b}
+section{padding:clamp(36px,5vw,68px) max(5vw,16px)}
+section:nth-of-type(even){background:var(--soft)}
+section>div{max-width:1160px;margin:0 auto}
+h2{font-size:clamp(28px,4vw,38px);margin-bottom:10px}
+h3{font-size:22px;margin:0 0 6px;color:var(--green)}
+p{margin:0 0 12px;max-width:46em}
+ol,ul{margin:0 0 14px;padding-left:1.4em;max-width:46em}li{margin:5px 0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,52px);align-items:center;margin-top:22px}
+.two.top{align-items:start}
+.shot{border-radius:14px;width:100%;height:auto}
+.model{margin:0 auto;max-height:360px;width:auto}
+figure{margin:0}figcaption{font-size:14px;color:var(--sub);margin-top:8px}
+.steps{list-style:none;padding:0;max-width:none;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;margin:24px 0 0}
+.steps li{margin:0;text-align:center;font-size:14px;line-height:1.5}
+.steps img{width:76px;margin:0 auto 6px}.steps b{display:block;font:20px Jua,"Malgun Gothic",sans-serif}
+table{width:100%;border-collapse:collapse;margin:14px 0}
+th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:middle}
+th{font-size:14px;color:var(--sub);font-weight:500}
+td:first-child{font-weight:700}
+.it{display:inline-flex;align-items:center;gap:4px;margin:2px 10px 2px 0;white-space:nowrap;font-weight:400;vertical-align:middle}
+.it img{width:30px;height:30px}
+.c{display:inline-flex;align-items:center;gap:4px;font-weight:700;white-space:nowrap;vertical-align:middle;line-height:1;position:relative;top:-2px}.c img{width:22px;height:22px}
+.dev{display:grid;grid-template-columns:220px minmax(0,1fr) minmax(0,1.15fr);gap:28px;align-items:center;padding:26px 0;border-top:1px solid var(--line)}
+.dev>img{max-height:240px;width:auto;margin:0 auto}
+.rec{list-style:none;padding:0;margin:8px 0 0}.rec li{margin:10px 0}
+.rec b{display:flex;align-items:center;gap:6px}.rec b img{width:36px}
+.places{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;margin-top:24px}
+.places img{height:140px;width:100%;object-fit:contain;object-position:center bottom;margin-bottom:10px}
+.places>div{text-align:center}p+h3{margin-top:22px}.places h3{font-size:20px}.places p{font-size:15px;line-height:1.55;margin:0}
+.tip{background:light-dark(#fdeeee,#3a2036);border-radius:12px;padding:14px 18px;max-width:46em;margin:16px 0 0}
+.key{display:inline-block;min-width:32px;text-align:center;border:1px solid var(--sub);border-bottom-width:3px;border-radius:7px;padding:0 8px;font-weight:700;background:var(--bg);line-height:1.6}
+code{background:light-dark(#e3ebe6,#26385e);border-radius:6px;padding:2px 8px;font:500 15px "Noto Sans KR",sans-serif}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+#q{flex:1 1 240px;height:46px;border:2px solid var(--line);border-radius:12px;padding:0 16px;font:16px "Noto Sans KR",sans-serif;background:var(--bg);color:var(--ink)}
+.tools button{height:46px;border:2px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;padding:0 15px;font:17px Jua,"Malgun Gothic",sans-serif;cursor:pointer}
+.tools button[aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:#fff}
+#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:0 28px}
+#list div{display:flex;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+#list img{width:52px;height:52px;flex:none}#list b{display:block}#list span{font-size:14px;color:var(--sub);line-height:1.5;display:block}
+details{border-bottom:1px solid var(--line);max-width:52em}summary{cursor:pointer;padding:14px 0;font:20px/1.4 Jua,"Malgun Gothic",sans-serif}details p{padding-bottom:6px}
+footer{background:var(--deep);color:#fff;padding:32px max(5vw,16px);text-align:center;font:20px Jua,"Malgun Gothic",sans-serif}
+footer img{width:64px;margin:0 auto 8px}
+.scroll{overflow-x:auto}
+@media(max-width:1180px){nav a:last-child{margin-right:40px}nav::after{content:"";position:sticky;right:calc(-1*max(5vw,16px));flex:none;width:56px;margin-left:-56px;pointer-events:none;background:linear-gradient(90deg,#123f2b00,#123f2b)}}
+@media(max-width:960px){.dev{grid-template-columns:160px minmax(0,1fr)}.dev figure{grid-column:1/-1}.steps{grid-template-columns:repeat(4,minmax(0,1fr))}.places{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.two{grid-template-columns:minmax(0,1fr)}.dev{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}th,td{padding:9px 6px;font-size:15px}.places img{height:110px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero"><div>
+<h1>크리스마스의 악몽</h1>
+<p>산타 공방의 일꾼이 되어 선물을 만들고, 썰매로 마을 16채에 배송한 뒤 퇴근하는 서버입니다. 12월 23일부터 25일까지 열립니다.</p>
+<a class="go" href="#start">처음 오셨나요</a>
+</div></header>
+<nav class="scroll" aria-label="목차"></nav>
+<main>
+
+<section id="start" data-n="시작하기"><div>
+<h2>시작하기</h2>
+<div class="two top"><div>
+<h3>접속</h3>
+<ol><li>안내받은 전용 런처를 설치합니다.</li><li>마인크래프트 계정으로 로그인하고 <b>게임 시작</b>을 누릅니다.</li><li>필요한 모드와 리소스팩은 런처가 자동으로 받습니다. 처음에는 몇 분 걸릴 수 있습니다.</li><li>닉네임 창이 뜨면 한글 2~8글자로 닉네임을 정합니다. 숫자를 섞어도 됩니다.</li></ol>
+</div><div>
+<h3>처음 받는 것</h3>
+<p><span data-i="land_deed"></span><span data-i="watering_can"></span><span data-i="harvest_shears"></span><span data-i="oven_mitt"></span></p>
+<p>씨앗 5종과 시작 <span class="c" data-c>코인</span>도 함께 받습니다. 땅문서로 내 땅부터 잡으면 됩니다.</p>
+</div></div>
+<h3 style="margin-top:34px">선물 배송 순서</h3>
+<ol class="steps" id="steps"></ol>
+</div></section>
+
+<section id="lobby" data-n="로비 안내"><div>
+<h2>로비 안내</h2>
+<p>가운데 졸업 트리를 두고 동서남북으로 큰길이 나 있습니다. 서쪽 길에 배송 마을로 가는 <b>썰매 포탈</b>, 동쪽 길에 <b>야생 포탈</b>이 있고, 네 구역의 빈 눈밭은 개인 땅으로 쓸 수 있습니다.</p>
+<div class="places" id="places"></div>
+</div></section>
+
+<section id="land" data-n="내 땅"><div>
+<h2>내 땅</h2>
+<div class="two"><div>
+<ol><li>로비 네 구역의 눈 덮인 잔디 위에서 <b>땅문서</b>를 손에 듭니다.</li><li>내가 선 자리를 가운데로 21×21칸 범위가 보입니다. 초록이면 설치할 수 있고, 빨강이면 자리를 옮겨야 합니다.</li><li>우클릭하면 땅 표지가 서고 내 땅이 됩니다.</li></ol>
+<p>길과 광장, 다른 사람의 땅에는 겹쳐서 설치할 수 없습니다. 위치를 바꾸고 싶으면 땅 표지를 눌러 땅문서로 되돌립니다.</p>
+<h3>친구 초대</h3>
+<p>땅 표지를 누르고 <b>초대하기</b>에서 친구 닉네임을 적은 뒤 후보를 누릅니다. 받은 친구가 <span class="key">Y</span>를 누르면 함께 쓰는 땅이 되고, <span class="key">N</span>을 누르면 거절됩니다.</p>
+<p><code>/내땅</code>을 입력하면 언제든 내 땅으로 이동합니다.</p>
+</div><figure><img class="model" src="img/d_claim.png" alt="우편함이 달린 땅 표지"><figcaption style="text-align:center">내 땅에 세워지는 땅 표지</figcaption></figure></div>
+</div></section>
+
+<section id="gather" data-n="재료 모으기"><div>
+<h2>재료 모으기</h2>
+<div class="two top"><div>
+<h3>농사</h3>
+<ol><li>괭이로 내 땅을 갈고 씨앗을 심습니다.</li><li><b>루돌프 물뿌리개</b>로 물을 한 번 주면 다 자랄 때까지 자랍니다. 보통 4~5분 걸립니다.</li><li>다 자란 작물은 <b>눈꽃 수확 가위</b>로 수확합니다.</li></ol>
+<p>뼛가루를 쓰면 한 단계 바로 자랍니다.</p>
+<p data-l="ginger winter_strawberry peppermint cotton_boll cacao_pod"></p>
+</div><div>
+<h3>공용 목장</h3>
+<p>헛간 안에서 우유, 달걀, 양털을 1분마다 한 번씩 받을 수 있습니다. 우유를 짜려면 빈 양동이가 필요합니다.</p>
+<h3>낚시</h3>
+<p>물가에서 낚싯대로 낚으면 물고기와 함께 바다 재료가 올라옵니다. 낚싯대는 엘프 마트에서 팝니다.</p>
+<p data-l="pearl sea_glass ice_crystal seashell"></p>
+</div></div>
+<h3 style="margin-top:26px">야생</h3>
+<p>풀, 나무, 광물을 캐다 보면 재료가 가끔 함께 나옵니다. <code>/로비</code>를 입력하면 로비로 돌아옵니다.</p>
+<table><thead><tr><th>캐는 것</th><th>나올 수 있는 재료</th></tr></thead><tbody id="wild"></tbody></table>
+<h3 style="margin-top:30px">제작대 가공</h3>
+<p>일반 제작대에 재료를 넣으면 1개씩 나옵니다. 놓는 모양은 상관없습니다.</p>
+<table><thead><tr><th>결과</th><th>재료</th></tr></thead><tbody id="bench"></tbody></table>
+</div></section>
+
+<section id="craft" data-n="선물 만들기"><div>
+<h2>선물 만들기</h2>
+<p>엘프 마트에서 제작 장치를 사서 내 땅에 설치하고 우클릭합니다. 만들 것과 개수를 고르면 미니게임이 시작됩니다. 장치를 다시 들고 싶으면 웅크린 채 맨손으로 우클릭합니다.</p>
+<div id="devs"></div>
+<h3 style="margin-top:20px">별과 정확도</h3>
+<table><thead><tr><th>정확도</th><th>결과</th></tr></thead><tbody>
+<tr><td>90% 이상</td><td><span class="c" data-s="3"></span></td></tr><tr><td>75% 이상</td><td><span class="c" data-s="2"></span></td></tr><tr><td>60% 이상</td><td><span class="c" data-s="1"></span></td></tr><tr><td>60% 미만</td><td>실패, 재료 절반을 잃음</td></tr></tbody></table>
+<p>별이 많은 선물일수록 배송 보상이 커집니다. 도중에 <span class="key">ESC</span>로 그만두면 재료를 모두 돌려받습니다.</p>
+</div></section>
+
+<section id="wrap" data-n="주문과 포장"><div>
+<h2>주문과 포장</h2>
+<div class="two"><div>
+<h3>주문 데스크</h3>
+<p><span class="key">O</span>를 누르면 남은 주문과 배송할 집이 지도에 나옵니다. 주문마다 필요한 과자, 장난감, 장식이 정해져 있습니다. 별을 누른 주문은 화면 오른쪽 목록 맨 위에 고정됩니다.</p></div>
+<img class="shot" src="img/s_desk.jpg" alt="주문 데스크 화면. 마을 지도와 주문 목록" loading="lazy"></div>
+<div class="two"><img class="shot" src="img/s_wrap.jpg" alt="포장대 화면. 상자에 선물 세 개를 담는 모습" loading="lazy"><div>
+<h3>포장대</h3>
+<p>내 땅에 포장대를 설치하고 주문을 고릅니다. 주문에 적힌 선물 3개와 아래 포장 재료를 1개씩 갖추면 그 집에 갈 선물 상자가 나옵니다.</p>
+<p data-l="delivery_box wrapping_paper red_ribbon"></p></div></div>
+</div></section>
+
+<section id="sled" data-n="썰매 배송"><div>
+<h2>썰매 배송</h2>
+<div class="two"><div>
+<ol><li>로비 서쪽 큰길의 썰매 포탈로 들어가면 썰매에 탄 채로 마을에서 출발합니다.</li><li>화면 위에 다음에 갈 집 번호와 방향, 거리가 나옵니다.</li><li>선물 상자를 손에 들고 그 집 앞 선물함을 우클릭하면 배송이 끝납니다.</li></ol>
+<p>배송 보상은 <span class="c" data-c>1,000</span>이고, 상자에 담긴 선물의 별 1개마다 <span class="c" data-c>300</span>을 더 받습니다.</p>
+<p class="tip">돌, 나무, 벽에 세게 부딪히면 썰매가 부서지고 출발점으로 돌아갑니다. 눈 더미에는 부딪혀도 부서지지 않습니다.</p>
+</div><div><img class="model" src="img/d_sleigh.png" alt="루돌프가 끄는 빨간 썰매" style="width:min(100%,380px)">
+<table><tbody><tr><td><span class="key">W</span></td><td>앞으로 밀기</td></tr><tr><td><span class="key">S</span></td><td>멈추기</td></tr><tr><td><span class="key">A</span> <span class="key">D</span></td><td>방향 바꾸기</td></tr><tr><td><span class="key">C</span> 꾹</td><td>로비로 돌아가기</td></tr></tbody></table></div></div>
+</div></section>
+
+<section id="enh" data-n="도구 강화"><div>
+<h2>도구 강화</h2>
+<div class="two"><div>
+<p>요정 대장간의 모루를 우클릭하고 도구를 고릅니다. 한 번에 강화권 1장이 들고, 최대 +10까지 올릴 수 있습니다. 한 구역의 집 4채를 모두 배송하면 우편함으로 <b>강화권 5장</b>을 받습니다.</p>
+<table><thead><tr><th>지금 단계</th><th>실패했을 때</th></tr></thead><tbody><tr><td>+0 ~ +2</td><td>단계 유지</td></tr><tr><td>+3 ~ +5</td><td>유지 또는 1단계 하락</td></tr><tr><td>+6 ~ +9</td><td>유지, 1단계 하락 또는 파손</td></tr></tbody></table>
+<p>도구가 부서지면 +0 도구를 다시 받습니다.</p></div>
+<img class="shot" src="img/s_enh.jpg" alt="도구 강화 화면" loading="lazy"></div>
+<table><thead><tr><th>도구</th><th>강화 효과</th></tr></thead><tbody>
+<tr><td><span data-i="watering_can"></span></td><td>작물이 빨리 자랍니다. +3에 3×3, +6에 5×5, +9에 7×7칸까지 한 번에 물을 줍니다.</td></tr>
+<tr><td><span data-i="harvest_shears"></span></td><td>수확할 때 작물을 하나 더 얻을 확률이 단계마다 6%씩 오릅니다.</td></tr>
+<tr><td><span data-i="oven_mitt"></span></td><td>한 번에 굽는 개수가 단계마다 1개씩 늘어납니다.</td></tr></tbody></table>
+<h3 style="margin-top:22px">방지권</h3>
+<p><span data-i="guard_down"></span><span data-i="guard_break"></span></p>
+<p>가방에 넣어 두면 실제로 단계가 내려가거나 도구가 부서질 때만 1장을 써서 막아 줍니다. 대장간의 교환 요정에게서 강화권 3장과 방지권 1장을 서로 바꿀 수 있습니다.</p>
+</div></section>
+
+<section id="shop" data-n="상점"><div>
+<h2>상점</h2>
+<div class="two top"><div>
+<h3>엘프 마트</h3>
+<p>엘프 상인을 우클릭하면 씨앗, 재료, 도구, 제작 장치를 살 수 있습니다. 작물, 광물, 물고기, 남는 완성품은 팔 수 있습니다.</p>
+<table><thead><tr><th>자주 사는 것</th><th>가격</th></tr></thead><tbody id="mart"></tbody></table>
+</div><div>
+<h3>마일리지 상인</h3>
+<p>엘프 마트에 함께 있습니다. 방송 후원으로 쌓인 마일리지로 아래 물건을 삽니다.</p>
+<table><thead><tr><th>물건</th><th>가격</th></tr></thead><tbody id="mile"></tbody></table>
+</div></div>
+</div></section>
+
+<section id="gift" data-n="후원 효과"><div>
+<h2>후원 효과</h2>
+<p>방송에서 별풍선을 받으면 개수에 따라 게임에 바로 적용됩니다.</p>
+<div class="two top"><div><h3>후원받은 사람에게</h3>
+<table><thead><tr><th>별풍선</th><th>효과</th></tr></thead><tbody>
+<tr><td>50 · 51</td><td>룰렛으로 추가 주문 1~4개</td></tr><tr><td>500 · 510</td><td>룰렛으로 추가 주문 1~50개</td></tr>
+<tr><td>100</td><td>일반 상자 1개</td></tr><tr><td>1000</td><td>일반 상자 11개</td></tr><tr><td>300</td><td>고급 상자 1개</td></tr><tr><td>3000</td><td>고급 상자 11개</td></tr>
+<tr><td>112</td><td>루돌프 감옥 10분</td></tr><tr><td>222</td><td>온실 동결(작물이 얼어붙음) 또는 오븐 고장 3분</td></tr>
+<tr><td>4444</td><td>기본 주문 16개 초기화, 접속한 모두에게 일반 상자</td></tr><tr><td>그 밖의 개수</td><td>개수만큼 마일리지</td></tr></tbody></table></div>
+<div><h3>연주아 방송 후원, 모두에게</h3>
+<table><thead><tr><th>별풍선</th><th>효과</th></tr></thead><tbody>
+<tr><td>444</td><td>눈보라 2분, 폭등(다음 구매 1번 3배 가격), 타자 미션 2분 중 하나</td></tr><tr><td>500</td><td>고급 상자 1개</td></tr><tr><td>1004</td><td>3분 동안 재료가 1.5배 잘 나옴</td></tr><tr><td>1225</td><td>3분 동안 작물 성장, 재료 드랍, 배송 보상 2배</td></tr></tbody></table>
+<h3 style="margin-top:22px">상자 여는 법</h3>
+<p><span data-i="normal_box"></span><span data-i="premium_box"></span></p>
+<p>손에 들고 우클릭하면 1개, 웅크린 채 우클릭하면 전부 열립니다. 재료, 코인, 강화권, 방지권 같은 아이템이 나옵니다.</p></div></div>
+</div></section>
+
+<section id="jail" data-n="루돌프 감옥"><div>
+<h2>루돌프 감옥</h2>
+<div class="two"><div>
+<p>감옥에 갇히면 10분 동안 나갈 수 없습니다. 안에 있는 루돌프를 우클릭해서 목욕을 시키면 더 빨리 나올 수 있습니다.</p>
+<ul><li>비누칠, 헹구기, 말리기를 1분 안에 끝내면 수감 시간이 30초 줄어듭니다.</li><li>목욕은 한 번 갇힐 때마다 최대 7번 할 수 있습니다.</li><li>가방에 감옥 열쇠가 있으면 갇힐 때 자동으로 1개를 쓰고 5분이 줄어듭니다.</li><li>함께 갇힌 사람에게 눈덩이를 맞히면 그 사람의 목욕 시간이 5초 줄어듭니다.</li></ul></div>
+<img class="shot" src="img/s_bath.jpg" alt="루돌프 목욕 미니게임 화면" loading="lazy"></div>
+</div></section>
+
+<section id="off" data-n="퇴근"><div>
+<h2>퇴근</h2>
+<p>기본 배송 16채와 추가 주문을 모두 끝내면 화면 왼쪽 위의 퇴근 버튼이 켜집니다. <span class="key">K</span>를 누르고 60초를 버티면 퇴근에 성공합니다.</p>
+<p class="tip">60초 안에 추가 주문이나 방해를 받으면 퇴근이 취소됩니다. 추가 주문으로 취소됐다면 새로 들어온 주문만 끝내고 다시 도전하면 됩니다.</p>
+<p style="margin-top:16px">퇴근에 성공하면 로비의 졸업 트리에 장식이 하나 걸리고, 한마디를 남길 수 있습니다.</p>
+</div></section>
+
+<section id="items" data-n="아이템 도감"><div>
+<h2>아이템 도감</h2>
+<div class="tools"><input id="q" type="search" placeholder="아이템 이름이나 재료 검색" aria-label="아이템 검색"></div>
+<div class="tools" id="kinds" style="margin-top:-6px"></div>
+<div id="list"></div><p id="none" hidden>찾는 아이템이 없습니다.</p>
+</div></section>
+
+<section id="keys" data-n="단축키"><div>
+<h2>단축키와 명령어</h2>
+<div class="two top"><table><thead><tr><th>키</th><th>기능</th></tr></thead><tbody>
+<tr><td><span class="key">O</span></td><td>주문 데스크</td></tr><tr><td><span class="key">I</span></td><td>내 정보</td></tr><tr><td><span class="key">M</span></td><td>우편함</td></tr><tr><td><span class="key">U</span></td><td>쓰레기통</td></tr><tr><td><span class="key">K</span></td><td>퇴근하기</td></tr><tr><td><span class="key">Y</span> <span class="key">N</span></td><td>땅 초대 수락, 거절</td></tr><tr><td><span class="key">C</span> 꾹</td><td>썰매에서 로비로</td></tr></tbody></table>
+<div><table><thead><tr><th>명령어</th><th>기능</th></tr></thead><tbody>
+<tr><td><code>/로비</code></td><td>로비로 이동</td></tr><tr><td><code>/내땅</code></td><td>내 땅으로 이동</td></tr><tr><td><code>/땅 초대 닉네임</code></td><td>친구 초대</td></tr><tr><td><code>/땅 추방 닉네임</code></td><td>친구 내보내기</td></tr><tr><td><code>/퇴근</code></td><td>퇴근 도전</td></tr></tbody></table>
+<img class="shot" src="img/s_hud.jpg" alt="화면 왼쪽 위의 시간, 남은 선물, 코인, 마일리지와 메뉴" loading="lazy" style="margin-top:14px"></div></div>
+</div></section>
+
+<section id="faq" data-n="자주 묻는 질문"><div>
+<h2>자주 묻는 질문</h2>
+<details open><summary>가방이 꽉 찼는데 아이템을 받으면 어떻게 되나요?</summary><p>우편함으로 들어갑니다. <span class="key">M</span>을 눌러 자리가 있을 때 받으면 됩니다.</p></details>
+<details open><summary>작물이 안 자랍니다.</summary><p>심은 뒤에 물뿌리개로 물을 줘야 자라기 시작합니다. 온실 동결로 언 작물은 우클릭 3번으로 녹인 뒤 물을 다시 줍니다.</p></details>
+<details open><summary>쿠키 오븐이 안 열립니다.</summary><p>산타의 오븐 장갑이 가방에 있어야 합니다. 오븐 고장 효과를 받으면 3분 동안 쓸 수 없습니다.</p></details>
+<details open><summary>선물함에 상자가 안 들어갑니다.</summary><p>선물 상자마다 받는 집이 정해져 있습니다. 상자 이름에 적힌 번호의 집으로 가야 합니다.</p></details>
+<details open><summary>죽으면 아이템을 잃나요?</summary><p>인벤세이브권이 가방에 있으면 1장을 쓰고 아이템을 지킵니다.</p></details>
+<details open><summary>쓰레기통에 버린 아이템을 되찾을 수 있나요?</summary><p>되찾을 수 없습니다. 작업 도구 3종과 땅문서는 실수로 버리지 않게 막혀 있습니다.</p></details>
+</div></section>
+</main>
+<footer><img src="img/icon.png" alt="">크리스마스의 악몽</footer>
+<script src="icons.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s),im=(k,a='')=>`<img src="${IC[k]}" alt="${a}">`;
+// 아이템: 아이디|이름|분류|얻는 법
+const D=`ginger|생강|작물|생강 씨앗을 심어 수확
+winter_strawberry|겨울딸기|작물|겨울딸기 씨앗을 심어 수확
+peppermint|박하|작물|박하 씨앗을 심어 수확
+cotton_boll|솜꽃|작물|솜꽃 씨앗을 심어 수확
+cacao_pod|카카오 열매|작물|카카오 씨앗을 심어 수확
+ginger_seeds|생강 씨앗|씨앗|엘프 마트, 풀, 나뭇잎, 작물 수확
+strawberry_seeds|겨울딸기 씨앗|씨앗|엘프 마트, 풀, 나뭇잎, 작물 수확
+mint_seeds|박하 씨앗|씨앗|엘프 마트, 풀, 나뭇잎, 작물 수확
+cotton_seeds|솜꽃 씨앗|씨앗|엘프 마트, 풀, 나뭇잎, 작물 수확
+cacao_seeds|카카오 씨앗|씨앗|엘프 마트, 풀, 나뭇잎, 작물 수확
+pearl|진주|재료|낚시, 금 광석, 엘프 마트
+sea_glass|바다유리|재료|낚시, 에메랄드 광석, 엘프 마트
+ice_crystal|얼음 수정|재료|낚시, 다이아몬드 광석, 엘프 마트
+seashell|반짝 조개껍데기|재료|낚시, 엘프 마트
+pine_cone|솔방울|재료|나무와 나뭇잎, 엘프 마트
+holly|호랑가시 잎|재료|나뭇잎, 엘프 마트
+flour|밀가루|가공품|제작대: 밀 2개
+butter|버터|가공품|제작대: 우유 1개
+cotton|솜|가공품|제작대: 솜꽃 2개
+cloth|천|가공품|제작대: 양털 2개
+toy_parts|나무 부품|가공품|제작대: 판자 2개. 석탄 광석에서도 나옴
+clockwork|태엽|가공품|제작대: 철 주괴 2개. 구리·철 광석에서도 나옴
+glass_bead|유리구슬|가공품|제작대: 바다유리 2개. 청금석 광석에서도 나옴
+red_ribbon|빨간 리본|가공품|제작대: 솜 1개, 빨간 염료 1개. 레드스톤 광석에서도 나옴
+wrapping_paper|포장지|가공품|제작대: 종이 2개, 아무 염료 1개
+delivery_box|배송 상자|가공품|제작대: 나무 부품 2개, 종이 1개
+gingerbread_cookie|진저브레드 쿠키|선물|쿠키 오븐
+strawberry_cake|딸기 케이크|선물|쿠키 오븐
+candy_cane|박하 지팡이 사탕|선물|쿠키 오븐
+choco_cookie|초코칩 쿠키|선물|쿠키 오븐
+teddy_bear|곰 인형|선물|장난감 작업대
+toy_train|나무 기차|선물|장난감 작업대
+snowman_musicbox|눈사람 오르골|선물|장난감 작업대
+ornament|오너먼트|선물|장식 작업대
+pinecone_wreath|솔방울 리스|선물|장식 작업대
+shell_star|조개 별장식|선물|장식 작업대
+gift_box|선물 상자|선물|포장대에서 포장. 적힌 번호의 집으로 배송
+watering_can|루돌프 물뿌리개|도구|첫 접속 때 받음. 작물에 물 주기
+harvest_shears|눈꽃 수확 가위|도구|첫 접속 때 받음. 다 자란 작물 수확
+oven_mitt|산타의 오븐 장갑|도구|첫 접속 때 받음. 쿠키 오븐에 필요
+land_deed|땅문서|도구|첫 접속 때 받음. 내 땅 설치
+dev_oven|쿠키 오븐|장치|엘프 마트. 과자 굽기
+dev_toy|장난감 작업대|장치|엘프 마트. 장난감 조립
+dev_deco|장식 작업대|장치|엘프 마트. 장식 만들기
+dev_wrap|포장대|장치|엘프 마트. 선물 상자 포장
+normal_box|일반 상자|특별|후원, 마일리지 상인. 우클릭으로 열기
+premium_box|고급 상자|특별|후원, 마일리지 상인. 우클릭으로 열기
+enhance_ticket|강화권|특별|구역 배송 완료, 상자, 마일리지 상인
+guard_down|하락방지권|특별|상자, 교환 요정, 마일리지 상인
+guard_break|파괴방지권|특별|상자, 교환 요정, 마일리지 상인
+inv_save|인벤세이브권|특별|상자, 마일리지 상인. 죽었을 때 가방을 지킴
+jail_key|감옥 열쇠|특별|고급 상자, 마일리지 상인. 수감 시간 5분 감소`.split('\n').map(l=>l.split('|'));
+const N=Object.fromEntries(D.map(d=>[d[0],d[1]])),V={sugar:'설탕',egg_basket:'달걀',milk_pail:'우유',wool_ball:'양털'};
+// 재료 글: "아이디*개수" 또는 "=글자*개수"
+const it=s=>{const[k,n]=s.split('*');return`<span class="it">${k[0]=='='?k.slice(1):im(k)+(N[k]||V[k])}${n?' '+n+'개':''}</span>`},its=s=>s.split(' ').map(x=>it(x.replace(/_ /g,' '))).join('');
+document.querySelectorAll('[data-i]').forEach(e=>e.innerHTML=it(e.dataset.i));
+document.querySelectorAll('[data-l]').forEach(e=>e.innerHTML=its(e.dataset.l));
+document.querySelectorAll('[data-c]').forEach(e=>e.insertAdjacentHTML('afterbegin',im('coin','코인')));
+document.querySelectorAll('[data-s]').forEach(e=>{const n=+e.dataset.s;e.innerHTML=im('star','별').repeat(n)+n+'개'});
+$('#steps').innerHTML=[['land_deed','내 땅 잡기','땅문서로 설치'],['winter_strawberry','재료 모으기','농사, 낚시, 야생'],['gingerbread_cookie','선물 만들기','미니게임'],['gift_box','포장하기','주문에 맞춰'],['sleigh_bell','배송하기','썰매로 16채'],['enhance_ticket','도구 강화','최대 +10'],['bell','퇴근하기','60초 버티기']].map(s=>`<li>${im(s[0])}<b>${s[1]}</b>${s[2]}</li>`).join('');
+$('#places').innerHTML=[['mart','엘프 마트','사고팔기, 제작 장치 구매, 마일리지 상점'],['barn','공용 목장','우유, 달걀, 양털 받기'],['forge','요정 대장간','도구 강화와 방지권 교환'],['station','썰매 정류장','배송 마을로 출발하는 서쪽 길'],['jail','루돌프 감옥','갇히면 루돌프 목욕 담당']].map(p=>`<div><img src="img/b_${p[0]}.png" alt="${p[1]} 건물"><h3>${p[1]}</h3><p>${p[2]}</p></div>`).join('');
+const rows=(id,a)=>$(id).innerHTML=a.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('');
+rows('#wild',[['풀','씨앗 5종'],['나뭇잎',its('pine_cone holly =씨앗_5종').replace('_5',' 5')],['나무',it('pine_cone')],['석탄 광석',it('toy_parts')],['구리 · 철 광석',it('clockwork')],['청금석 광석',it('glass_bead')],['레드스톤 광석',it('red_ribbon')],['금 광석',it('pearl')],['다이아몬드 광석',it('ice_crystal')],['에메랄드 광석',it('sea_glass')]]);
+rows('#bench',[['flour','=밀*2'],['butter','milk_pail*1'],['cotton','cotton_boll*2'],['cloth','wool_ball*2'],['toy_parts','=판자*2'],['clockwork','=철_주괴*2'],['glass_bead','sea_glass*2'],['red_ribbon','cotton*1 =빨간_염료*1'],['wrapping_paper','=종이*2 =아무_염료*1'],['delivery_box','toy_parts*2 =종이*1']].map(r=>[it(r[0]),its(r[1]).replace(/([가-힣])_(?=[가-힣])/g,'$1 ')]));
+$('#devs').innerHTML=[
+['oven','쿠키 오븐','리듬 게임','박자에 맞춰 <span class="key">D</span> <span class="key">F</span> <span class="key">J</span> <span class="key">K</span>를 누릅니다. 긴 노트는 끝까지 누르고 있어야 합니다. 오븐 장갑이 필요합니다.','rhythm',[['gingerbread_cookie','flour*2 ginger*1 sugar*1 butter*1'],['strawberry_cake','flour*2 egg_basket*2 winter_strawberry*3 milk_pail*1'],['candy_cane','sugar*2 peppermint*2'],['choco_cookie','flour*2 cacao_pod*2 sugar*1 butter*1']]],
+['toy','장난감 작업대','구슬 돌리기','구슬이 다음 칸에 닿는 순간 <span class="key">스페이스</span>나 아무 키를 누릅니다.','orbit',[['teddy_bear','cloth*2 cotton*2 pearl*1'],['toy_train','toy_parts*3 clockwork*1'],['snowman_musicbox','ice_crystal*1 clockwork*1 toy_parts*1']]],
+['deco','장식 작업대','탑 쌓기','<span class="key">스페이스</span>나 클릭으로 층을 내려놓습니다. 아래층과 어긋난 만큼 잘리고, 딱 맞으면 조금 넓어집니다.','stack',[['ornament','glass_bead*2 red_ribbon*1'],['pinecone_wreath','pine_cone*3 holly*2 red_ribbon*1'],['shell_star','seashell*2 pearl*1']]]
+].map(d=>`<div class="dev"><img src="img/d_${d[0]}.png" alt="${d[1]}"><div><h3>${d[1]}</h3><ul class="rec">${d[5].map(r=>`<li><b>${im(r[0])}${N[r[0]]}</b>${its(r[1])}</li>`).join('')}</ul></div><figure><img class="shot" src="img/g_${d[4]}.jpg" alt="${d[2]} 화면" loading="lazy"><figcaption><b>${d[2]}</b> · ${d[3]}</figcaption></figure></div>`).join('');
+const pr=(k,v)=>`<span class="c">${im(k,k=='coin'?'코인':'마일리지')}${v}</span>`;
+rows('#mart',[['씨앗 1개',pr('coin','100')],['낚싯대',pr('coin','200')],['양동이',pr('coin','100')],[it('delivery_box'),pr('coin','140')],[it('wrapping_paper'),pr('coin','100')],[it('red_ribbon'),pr('coin','120')],['제작 장치 1개',pr('coin','3,000')]]);
+rows('#mile',[['enhance_ticket','200'],['normal_box','300'],['inv_save','400'],['guard_down','500'],['jail_key','600'],['guard_break','900'],['premium_box','1,500']].map(r=>[it(r[0]),pr('mileage',r[1])]));
+// 도감 검색
+let kind='전체';const ks=['전체',...new Set(D.map(d=>d[2]))];
+const draw=()=>{const q=$('#q').value.trim();const a=D.filter(d=>(kind=='전체'||d[2]==kind)&&(!q||(d[1]+d[3]).includes(q)));
+$('#list').innerHTML=a.map(d=>`<div>${im(d[0])}<p style="margin:0"><b>${d[1]}</b><span>${d[3]}</span></p></div>`).join('');$('#none').hidden=a.length>0;
+$('#kinds').innerHTML=ks.map(k=>`<button type="button" aria-pressed="${k==kind}">${k}</button>`).join('')};
+$('#kinds').addEventListener('click',e=>{if(e.target.matches('button')){kind=e.target.textContent;draw()}});$('#q').addEventListener('input',draw);draw();
+addEventListener('claude:export',e=>e.detail.setRows('#list',D.map(d=>({이름:d[1],분류:d[2],'얻는 법':d[3]}))));
+// 목차
+const S=[...document.querySelectorAll('section')],nav=$('nav');nav.innerHTML=S.map(s=>`<a href="#${s.id}">${s.dataset.n}</a>`).join('');
+let cur=null;const mark=()=>{let c=S[0];for(const s of S)if(s.getBoundingClientRect().top<140)c=s;if(c===cur)return;cur=c;
+[...nav.children].forEach(a=>{const on=a.hash=='#'+c.id;a.classList.toggle('on',on);if(on)nav.scrollTo({left:a.offsetLeft-nav.clientWidth/2+a.offsetWidth/2})})};
+addEventListener('scroll',mark,{passive:true});mark();
+}
+</script>
+</body>
+</html>
