@@ -197,7 +197,7 @@ footer img{width:64px;margin:0 auto 8px}
 <table><thead><tr><th>자주 사는 것</th><th>가격</th></tr></thead><tbody id="mart"></tbody></table>
 </div><div>
 <h3>마일리지 상인</h3>
-<p>엘프 마트에 함께 있습니다. 방송 후원으로 쌓인 마일리지로 아래 물건을 삽니다.</p>
+<p>엘프 마트에 함께 있습니다. 방송에서 효과가 정해지지 않은 개수로 후원받으면 그 개수만큼 마일리지가 쌓입니다. 쌓인 마일리지로 아래 물건을 삽니다.</p>
 <table><thead><tr><th>물건</th><th>가격</th></tr></thead><tbody id="mile"></tbody></table>
 </div></div>
 </div></section>
@@ -337,7 +337,7 @@ $('#devs').innerHTML=[
 ].map(d=>`<div class="dev"><img src="img/d_${d[0]}.png" alt="${d[1]}"><div><h3>${d[1]}</h3><ul class="rec">${d[5].map(r=>`<li><b>${im(r[0])}${N[r[0]]}</b>${its(r[1])}</li>`).join('')}</ul></div><figure><img class="shot" src="img/g_${d[4]}.jpg" alt="${d[2]} 화면" loading="lazy"><figcaption><b>${d[2]}</b> · ${d[3]}</figcaption></figure></div>`).join('');
 const pr=(k,v)=>`<span class="c">${im(k,k=='coin'?'코인':'마일리지')}${v}</span>`;
 rows('#mart',[['씨앗 1개',pr('coin','100')],['낚싯대',pr('coin','200')],['양동이',pr('coin','100')],[it('delivery_box'),pr('coin','140')],[it('wrapping_paper'),pr('coin','100')],[it('red_ribbon'),pr('coin','120')],['제작 장치 1개',pr('coin','3,000')]]);
-rows('#mile',[['enhance_ticket','200'],['normal_box','300'],['inv_save','400'],['guard_down','500'],['jail_key','600'],['guard_break','900'],['premium_box','1,500']].map(r=>[it(r[0]),pr('mileage',r[1])]));
+rows('#mile',[['normal_box','100'],['enhance_ticket','200'],['premium_box','300'],['inv_save','400'],['guard_down','500'],['jail_key','600'],['guard_break','900']].map(r=>[it(r[0]),pr('mileage',r[1])]));
 // 도감 검색
 let kind='전체';const ks=['전체',...new Set(D.map(d=>d[2]))];
 const draw=()=>{const q=$('#q').value.trim();const a=D.filter(d=>(kind=='전체'||d[2]==kind)&&(!q||(d[1]+d[3]).includes(q)));
