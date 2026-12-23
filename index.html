@@ -224,7 +224,7 @@ footer img{width:64px;margin:0 auto 8px}
 <h2>루돌프 감옥</h2>
 <div class="two"><div>
 <p>감옥에 갇히면 10분 동안 나갈 수 없습니다. 안에 있는 루돌프를 우클릭해서 목욕을 시키면 더 빨리 나올 수 있습니다.</p>
-<ul><li>비누칠, 헹구기, 말리기를 1분 안에 끝내면 수감 시간이 30초 줄어듭니다.</li><li>목욕은 한 번 갇힐 때마다 최대 5번 할 수 있습니다.</li><li>가방에 감옥 열쇠가 있으면 갇힐 때 자동으로 1개를 쓰고 5분이 줄어듭니다.</li><li>감옥에 들어가면 눈덩이 16개를 받습니다. 함께 갇힌 사람에게 맞히면 잠시 느려지고, 목욕 중이면 1분 제한 시간이 5초 깎입니다.</li></ul></div>
+<ul><li>비누칠, 헹구기, 말리기를 1분 안에 끝내면 수감 시간이 30초 줄어듭니다.</li><li>목욕은 한 번 갇힐 때마다 5번 할 수 있고, 갇힌 동안 또 걸리면 5번 더 늘어납니다.</li><li>가방에 감옥 열쇠가 있으면 갇힐 때 자동으로 1개를 쓰고 5분이 줄어듭니다.</li><li>감옥에 들어가면 눈덩이 16개를 받습니다. 함께 갇힌 사람에게 맞히면 잠시 느려지고, 목욕 중이면 1분 제한 시간이 5초 깎입니다.</li></ul></div>
 <img class="shot" src="img/s_bath.jpg" alt="루돌프 목욕 미니게임 화면" loading="lazy"></div>
 </div></section>
 
@@ -286,9 +286,9 @@ holly|호랑가시 잎|재료|나뭇잎, 엘프 마트
 flour|밀가루|가공품|제작대: 밀 2개
 butter|버터|가공품|제작대: 우유 1개
 cotton|솜|가공품|제작대: 솜꽃 2개
-cloth|천|가공품|제작대: 양털 2개
-toy_parts|나무 부품|가공품|제작대: 판자 2개. 석탄 광석에서도 나옴
-clockwork|태엽|가공품|제작대: 철 주괴 2개. 구리·철 광석에서도 나옴
+cloth|천|가공품|제작대: 양털 2개를 위아래로
+toy_parts|나무 부품|가공품|제작대: 판자 2개를 가로로 나란히. 석탄 광석에서도 나옴
+clockwork|태엽|가공품|제작대: 철 주괴 2개를 위아래로. 구리·철 광석에서도 나옴
 glass_bead|유리구슬|가공품|제작대: 바다유리 2개. 청금석 광석에서도 나옴
 red_ribbon|빨간 리본|가공품|제작대: 솜 1개, 빨간 염료 1개. 레드스톤 광석에서도 나옴
 wrapping_paper|포장지|가공품|제작대: 종이 2개, 아무 염료 1개
@@ -330,7 +330,7 @@ $('#steps').innerHTML=[['land_deed','내 땅 잡기','땅문서로 설치'],['wi
 $('#places').innerHTML=[['mart','엘프 마트','사고팔기, 제작 장치 구매, 마일리지 상점'],['barn','공용 목장','우유, 달걀, 양털 받기'],['forge','요정 대장간','도구 강화와 방지권 교환'],['station','썰매 정류장','배송 마을로 출발하는 서쪽 길'],['jail','루돌프 감옥','갇히면 루돌프 목욕 담당']].map(p=>`<div><img src="img/b_${p[0]}.png" alt="${p[1]} 건물"><h3>${p[1]}</h3><p>${p[2]}</p></div>`).join('');
 const rows=(id,a)=>$(id).innerHTML=a.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('');
 rows('#wild',[['풀','씨앗 5종'],['나뭇잎',its('pine_cone holly =씨앗_5종').replace('_5',' 5')],['나무',it('pine_cone')],['석탄 광석',it('toy_parts')],['구리 · 철 광석',it('clockwork')],['청금석 광석',it('glass_bead')],['레드스톤 광석',it('red_ribbon')],['금 광석',it('pearl')],['다이아몬드 광석',it('ice_crystal')],['에메랄드 광석',it('sea_glass')]]);
-rows('#bench',[['flour','=밀*2'],['butter','milk_pail*1'],['cotton','cotton_boll*2'],['cloth','wool_ball*2'],['toy_parts','=판자*2'],['clockwork','=철_주괴*2'],['glass_bead','sea_glass*2'],['red_ribbon','cotton*1 =빨간_염료*1'],['wrapping_paper','=종이*2 =아무_염료*1'],['delivery_box','toy_parts*2 =종이*1']].map(r=>[it(r[0]),its(r[1]).replace(/([가-힣])_(?=[가-힣])/g,'$1 ')]));
+rows('#bench',[['flour','=밀*2'],['butter','milk_pail*1'],['cotton','cotton_boll*2'],['cloth','=양털(위아래로)*2'],['toy_parts','=판자(나란히)*2'],['clockwork','=철_주괴(위아래로)*2'],['glass_bead','sea_glass*2'],['red_ribbon','cotton*1 =빨간_염료*1'],['wrapping_paper','=종이*2 =아무_염료*1'],['delivery_box','toy_parts*2 =종이*1']].map(r=>[it(r[0]),its(r[1]).replace(/([가-힣])_(?=[가-힣])/g,'$1 ')]));
 $('#devs').innerHTML=[
 ['oven','쿠키 오븐','리듬 게임','박자에 맞춰 <span class="key">D</span> <span class="key">F</span> <span class="key">J</span> <span class="key">K</span>를 누릅니다. 긴 노트는 끝까지 누르고 있어야 합니다. 오븐 장갑이 필요합니다.','rhythm',[['gingerbread_cookie','flour*2 ginger*1 sugar*1 butter*1'],['strawberry_cake','flour*2 egg_basket*2 winter_strawberry*3 milk_pail*1'],['candy_cane','sugar*2 peppermint*2'],['choco_cookie','flour*2 cacao_pod*2 sugar*1 butter*1']]],
 ['toy','장난감 작업대','구슬 돌리기','구슬이 다음 칸에 닿는 순간 <span class="key">스페이스</span>나 아무 키를 누릅니다.','orbit',[['teddy_bear','cloth*2 cotton*2 pearl*1'],['toy_train','toy_parts*3 clockwork*1'],['snowman_musicbox','ice_crystal*1 clockwork*1 toy_parts*1']]],
